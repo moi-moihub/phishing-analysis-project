@@ -1,0 +1,15 @@
+# Email 1 - Phishing giả mạo Microsoft 365
+
+Domain:
+- m365-account-verify.com
+- vps-node44.xyz
+
+IP:
+- 198.51.100.42
+
+URL:
+- hxxps://login[.]microsoftonline[.]com[.]m365-account-verify[.]com/auth?user=nv.an
+
+Email addresses:
+- support@m365-account-verify.com
+- bounce-8842@m365-account-verify.com
